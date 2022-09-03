@@ -1,3 +1,5 @@
+If you are participating in the beta tests please copy the [TESTTORUN.md](https://github.com/oscarpedrero/BloodyShop/blob/master/TESTTORUN.md) template and add a new issue with the template filled in indicating your discord nickname in the post. 
+
 ## Configuration
 - [ ] Disable store from settings
 - [ ] Enablestore from settings
