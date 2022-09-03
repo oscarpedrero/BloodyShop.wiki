@@ -133,12 +133,6 @@ MaxCoinsPerDayPerPlayerPvp = 20
 |DropSystem|`DropPvpCoinsMax`            |  Maximum currency can drop victory in PVP| 20
 |DropSystem|`MaxCoinsPerDayPerPlayerPvp`            |  Maximum number of currency that a user can get per day by victory in PVP| 20
 
-### Tests to run
-- [ ] Disable store from settings
-- [ ] Enablestore from settings
-- [ ] Try different GUIDs of different items for currency
-- [ ] Try different store names with special characters and see their behavior
-
 ## Admin commands
 
 There are currently four commands for admins:
@@ -151,16 +145,6 @@ There are currently four commands for admins:
 | `!bloodyshop remove <PrefabGUID>` | Command to remove an item from the store. To get the PrefabGUID you must visit the web [https://gaming.tools/v-rising/items](https://gaming.tools/v-rising/items) and get the PrefabGUID Value as shown in the image below
 
 ![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Images/prefabGUID.JPG?raw=true)
-
-#### Tests to run
-- [ ] Open the store and check if players can make a purchase
-- [ ] Close the store and check if players can make a purchase
-- [ ] Try to add an item to the store with an invalid GUID
-- [ ] Try to add an item without price
-- [ ] Try to add an item with a negative price or 0
-- [ ] Try to add an item without stock
-- [ ] Try to add an item with a negative stock or 0
-- [ ] Try to remove an item that does not exist in the list
 
 ## Admin UI
 
@@ -206,14 +190,6 @@ Once we have the product that we want to add to the store, we only have to fill 
 
 ![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Images/adminadduisearch.png?raw=true)
 
-#### Tests to run
-- [ ] Do object searches to test the search system
-- [ ] Add an item to the store
-- [ ] Attempting to add a product with a negative price
-- [ ]  Add more than 10 items to the store
-- [ ] Add more than 20 items to the store
-- [ ] Add more than 50 items to the store
-
 ### Delete Item
 
 We will now move on to the UI for deleting objects.
@@ -225,12 +201,6 @@ To do this, we will click on the "Delete Item" button on the navigation bar and 
 In this UI we can search for a store item or browse through the store pages until we find the desired item.
 
 Once we have the object that we want to delete, it is as simple as clicking on the "Delete" button to delete said object from the store.
-
-#### Tests to run
-- [ ] Search for an item from the store
-- [ ] Browse the different pages of the store.
-- [ ] Delete an item from the store.
-- [ ] Remove all items from the store
 
 ### Open / Close Store
 
@@ -245,16 +215,6 @@ Shop Open NavBar
 
 Shop Closed NavBar
 ![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Images/navarclosestore.png?raw=true)
-
-#### Tests to run
-- [ ] Close shop
-- [ ] Attempt to make a purchase with the store closed.
-- [ ] Attempting to add an item to the store while it is closed
-- [ ]  Attempt to delete an item when the store is closed
-- [ ] Open shop
-- [ ] Attempt to make a purchase with the store opened.
-- [ ] Attempting to add an item to the store while it is opened
-- [ ]  Attempt to delete an item when the store is opened
 
 # Server Player
 
@@ -280,19 +240,6 @@ In each line of the objects we can see the stock, the name of the object with it
 ![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Images/productlist.png?raw=true)
 
 To buy an object we will only have to hit the "BUY" button that contains each object that we want to buy.
-
-#### Tests to run
-- [ ] Search for an item in the store
-- [ ] Check that when you have done a search in the store the pagination continues to work when more than 10 objects match the entered search term
-- [ ] Browse the store with pagination
-- [ ] Buy an item
-- [ ]  Check that the available stock number is updated when we buy an object.
-- [ ] Buy the entire stock of an item
-- [ ] Check that an item disappears from the store when buying all the stock
-- [ ] Buy an infinite stock item
-- [ ]  Check that the store item does not disappear when we buy an infinite stock item
-- [ ] Check that the pagination works as the objects disappear from the store.
-
 
 ## Drop System
 
@@ -357,21 +304,5 @@ This is what happened in the different cases of the drop system on the death of 
 - ...      And so we would continue up to the level that is indicated for each NPC until we reach the limit per player per day, which in that case would not have any chance of getting drops from the store.
 
 This same configuration can be customized for the three drop events that we mentioned above.
-
-#### Tests to run
-- [ ] Check that the drop system drops the currency configured for the store
-- [ ] Check that the drop system works for the death of NPCs
-- [ ] Check that the drop system works for the death of VBlood
-- [ ] Check that the drop system works when you win a duel in PVP
-- [ ] Check that it is not possible to exceed the limit per day per player of the store coins to receive on the death of an NPC
-- [ ] Check that it is not possible to exceed the limit per day per player of the store coins to receive on the death of an VBlood
-- [ ]  Check that it is not possible to exceed the limit per day per player of the store coins to receive in the victory of a PVP duel
-- [ ] Check that the drop system increases every 10 levels the percentage of drop possibility of the NPC.
-- [ ] Check that the drop system increases every 10 levels the percentage of drop possibility of the VBlood.
-- [ ] Verify that the drop system increases the drop chance percentage of PVP duels every 10 levels.
-
-# Known bugs
-
-- [ ] If you disconnect from the server and try to connect again to the same server or another server, the game closes directly
 
 
