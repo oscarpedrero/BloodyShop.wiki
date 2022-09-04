@@ -1,8 +1,8 @@
 # Requirements
 
-- [BepInExPack V Rising](https://v-rising.thunderstore.io/package/BepInEx/BepInExPack_V_Rising/)
-- [Wetstone](https://v-rising.thunderstore.io/package/molenzwiebel/Wetstone/)
-- [VampireCommandFramework](https://github.com/decaprime/VampireCommandFramework)
+- [BepInExPack V Rising](https://v-rising.thunderstore.io/package/BepInEx/BepInExPack_V_Rising/) (Client and Server)
+- [Wetstone](https://v-rising.thunderstore.io/package/molenzwiebel/Wetstone/) (Client and Server)
+- [VampireCommandFramework](https://github.com/decaprime/VampireCommandFramework) (Only on the server)
 
 
 # Mod Server
