@@ -28,6 +28,16 @@ name = Bloody Shop
 # Default value: -949672483
 coinGUID = -949672483
 
+## Public announcement when an item is added or removed from the store
+# Setting type: Boolean
+# Default value: true
+announceAddRemovePublic = true
+
+## Public announcement when someone buys an item from the store
+# Setting type: Boolean
+# Default value: true
+announceBuyPublic = true
+
 [DropSystem]
 
 ## Enable Drop System
@@ -116,6 +126,8 @@ MaxCoinsPerDayPerPlayerPvp = 20
 |ConfigShop|`enabled `            | Define if the store is open or closed | true
 |ConfigShop|`name`| Store's name. This name will also serve as a prefix for the command, that is, if you put Black Market, for example, the system will parse the name, remove space and pass it to lowercase, so the command will be !blackmarket                 |Bloody Shop
 |ConfigShop|`coinGUID `            | Item that will be used as currency within the service, by default they are silver coins, if you want to change the item you must include the GUID of said object that you can get from https://gaming.tools/v-rising/items              | [-949672483](https://gaming.tools/v-rising/items/item_ingredient_silvercoin)
+|ConfigShop|`announceAddRemovePublic`            | Public announcement when an item is added or removed from the store | true
+|ConfigShop|`announceBuyPublic`            | Public announcement when someone buys an item from the store | true
 |DropSystem|`enabled`            | Enable Drop System  | true
 |DropSystem|`minPercentageDropNpc`            | Percent chance that an NPC will drop the type of currency from the shop | 5
 |DropSystem|`IncrementPercentageDropEveryTenLevelsNpc`            |  Percentage increase for every rank of 10 levels of the NPC| 5
@@ -216,7 +228,7 @@ Shop Open NavBar
 Shop Closed NavBar
 ![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Images/navarclosestore.png?raw=true)
 
-# Server Player
+# Client Player
 
 The user's navigation bar is different from that of the server administrators.
 
@@ -239,7 +251,7 @@ In each line of the objects we can see the stock, the name of the object with it
 
 ![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Images/productlist.png?raw=true)
 
-To buy an object we will only have to hit the "BUY" button that contains each object that we want to buy.
+To buy an object we will only have to fill in the amount of that object we want to buy and hit the "BUY" button that contains each object we want to buy.
 
 ## Drop System
 
