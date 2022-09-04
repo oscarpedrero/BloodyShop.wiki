@@ -5,7 +5,7 @@
 - [VampireCommandFramework](https://github.com/decaprime/VampireCommandFramework)
 
 
-# Server
+# Mod Server
 
 ## Configuration
 We will start with the configuration part.
