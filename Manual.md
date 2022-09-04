@@ -234,7 +234,7 @@ Shop Open NavBar
 Shop Closed NavBar
 ![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Images/navarclosestore.png?raw=true)
 
-# Client Player
+# Mod Client
 
 The user's navigation bar is different from that of the server administrators.
 
@@ -259,7 +259,7 @@ In each line of the objects we can see the stock, the name of the object with it
 
 To buy an object we will only have to fill in the amount of that object we want to buy and hit the "BUY" button that contains each object we want to buy.
 
-## Drop System
+# Drop System
 
 We have included a drop system for the store currency to be able to control the economy of the server.
 
