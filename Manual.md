@@ -1,5 +1,11 @@
+# Requirements
 
-# Server Admin
+- [BepInExPack V Rising](https://v-rising.thunderstore.io/package/BepInEx/BepInExPack_V_Rising/)
+- [Wetstone](https://v-rising.thunderstore.io/package/molenzwiebel/Wetstone/)
+- [VampireCommandFramework](https://github.com/decaprime/VampireCommandFramework)
+
+
+# Server
 
 ## Configuration
 We will start with the configuration part.
