@@ -1,3 +1,4 @@
+
 # Credits
 
 This mod idea was a suggestion from [@Daavy](https://ideas.vrisingmods.com/posts/11/silver-shop) on our community idea tracker, please go vote and suggest your ideas: https://ideas.vrisingmods.com/
@@ -176,7 +177,7 @@ There are currently four commands for admins:
 | `.shop open`                                   | Command to open the store         
 | `.shop close`                 | Command to open the store.
 | `.shop add <PrefabGUID> <Price> <Stock>`   | Command to add an item to the store. To get the PrefabGUID you must visit the web [https://gaming.tools/v-rising/items](https://gaming.tools/v-rising/items) and get the PrefabGUID Value as shown in the image below
-| `.shop remove <PrefabGUID>` | Command to remove an item from the store. To get the PrefabGUID you must visit the web [https://gaming.tools/v-rising/items](https://gaming.tools/v-rising/items) and get the PrefabGUID Value as shown in the image below
+| `.shop remove <NumberItem>` | Command to remove an item from the store.
 
 ![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Images/prefabGUID.JPG?raw=true)
 
@@ -252,6 +253,19 @@ Shop Closed NavBar
 
 # Mod Client
 
+## Client Commands
+| COMMAND                                          |DESCRIPTION
+|--------------------------------------------------|-------------------------------|
+| `.shop list`                                   | List of products available to buy in the store
+| `.shop buy <NumberItem> <Quantity>`                 | Buy an object from the store indicating the number of the list of products and the quantity to buy.
+| `.help BloodyShop`                 | Shows the help of all the available commands of the mod.
+
+> As seen in the image, the NumberItem is the first number that appears in the list in front of the product name and between brackets.
+
+![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Images/numberitem.png?raw=true)
+
+
+## Client UI
 The user's navigation bar is different from that of the server administrators.
 
 The client will only have a button on the navigation bar to open the store UI to be able to buy, as long as the store is open.
@@ -331,12 +345,10 @@ MaxCoinsPerDayPerPlayerNpc = 40
 ```
 This is what happened in the different cases of the drop system on the death of an NPC:
 
-- If the NPC is level from 1 to 10, his percentage chance of having a drop of coins from the earth is 10% with a maximum of 1 coin and a maximum of 5.
-- If the NPC is level from 11 to 20, his percentage chance of having a drop of coins from the earth is 12% with a maximum of 1 coin and a maximum of 5.
-- If the NPC is level from 21 to 30, his percentage chance of having a drop of coins from the earth is 14% with a maximum of 1 coin and a maximum of 5.
-- If the NPC is level 31 to 40, his percentage chance of having a drop of coins from the earth is 16% with a maximum of 1 coin and a maximum of 5.
+- If the NPC is level from 1 to 10, his percentage chance of having a drop of coins from the NPC is 10% with a maximum of 1 coin and a maximum of 5.
+- If the NPC is level from 11 to 20, his percentage chance of having a drop of coins from the NPC is 12% with a maximum of 1 coin and a maximum of 5.
+- If the NPC is level from 21 to 30, his percentage chance of having a drop of coins from the NPC is 14% with a maximum of 1 coin and a maximum of 5.
+- If the NPC is level 31 to 40, his percentage chance of having a drop of coins from the NPC is 16% with a maximum of 1 coin and a maximum of 5.
 - ...      And so we would continue up to the level that is indicated for each NPC until we reach the limit per player per day, which in that case would not have any chance of getting drops from the store.
 
 This same configuration can be customized for the three drop events that we mentioned above.
-
-
