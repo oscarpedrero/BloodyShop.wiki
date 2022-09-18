@@ -173,10 +173,10 @@ There are currently four commands for admins:
 
 | COMMAND                                          |DESCRIPTION
 |--------------------------------------------------|-------------------------------|
-| `!bloodyshop open`                                   | Command to open the store         
-| `!bloodyshop close`                 | Command to open the store.
-| `!bloodyshop add <PrefabGUID> <Price> <Stock>`   | Command to add an item to the store. To get the PrefabGUID you must visit the web [https://gaming.tools/v-rising/items](https://gaming.tools/v-rising/items) and get the PrefabGUID Value as shown in the image below
-| `!bloodyshop remove <PrefabGUID>` | Command to remove an item from the store. To get the PrefabGUID you must visit the web [https://gaming.tools/v-rising/items](https://gaming.tools/v-rising/items) and get the PrefabGUID Value as shown in the image below
+| `!shop open`                                   | Command to open the store         
+| `!shop close`                 | Command to open the store.
+| `!shop add <PrefabGUID> <Price> <Stock>`   | Command to add an item to the store. To get the PrefabGUID you must visit the web [https://gaming.tools/v-rising/items](https://gaming.tools/v-rising/items) and get the PrefabGUID Value as shown in the image below
+| `!shop remove <PrefabGUID>` | Command to remove an item from the store. To get the PrefabGUID you must visit the web [https://gaming.tools/v-rising/items](https://gaming.tools/v-rising/items) and get the PrefabGUID Value as shown in the image below
 
 ![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Images/prefabGUID.JPG?raw=true)
 
