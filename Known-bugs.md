@@ -1,3 +1,3 @@
-- No known bugs so far.
+- There are no known bugs so far.
 
 
