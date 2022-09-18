@@ -1,4 +1,3 @@
-
 # Credits
 
 This mod idea was a suggestion from [@Daavy](https://ideas.vrisingmods.com/posts/11/silver-shop) on our community idea tracker, please go vote and suggest your ideas: https://ideas.vrisingmods.com/
@@ -180,6 +179,10 @@ There are currently four commands for admins:
 | `.shop remove <NumberItem>` | Command to remove an item from the store.
 
 ![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Images/prefabGUID.JPG?raw=true)
+
+> As seen in the image, the NumberItem is the first number that appears in the list in front of the product name and between brackets.
+
+![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Images/numberitem.png?raw=true)
 
 ## Admin UI
 
