@@ -1,3 +1,4 @@
+
 # Credits
 
 This mod idea was a suggestion from [@Daavy](https://ideas.vrisingmods.com/posts/11/silver-shop) on our community idea tracker, please go vote and suggest your ideas: https://ideas.vrisingmods.com/
@@ -19,6 +20,11 @@ This mod idea was a suggestion from [@Daavy](https://ideas.vrisingmods.com/posts
 - [BepInExPack V Rising](https://v-rising.thunderstore.io/package/BepInEx/BepInExPack_V_Rising/) (Client and Server)
 - [Wetstone](https://v-rising.thunderstore.io/package/molenzwiebel/Wetstone/) (Client and Server)
 - [VampireCommandFramework](https://github.com/decaprime/VampireCommandFramework) (Only on the server)
+
+If we want to have the UI in the game we must install the mod also in the client. You can see how to install it thanks to the video that our colleague @godwin has created in which he explains how to do it.
+
+[![INSTALL MOD IN CLIENT](https://img.youtube.com/vi/j_JMjlVs43U/0.jpg)](https://www.youtube.com/watch?v=j_JMjlVs43U)
+
 
 
 # Mod Server
@@ -269,6 +275,11 @@ Shop Closed NavBar
 
 
 ## Client UI
+
+If we want to have the UI in the game we must install the mod also in the client. You can see how to install it thanks to the video that our colleague @godwin has created in which he explains how to do it.
+
+[![INSTALL MOD IN CLIENT](https://img.youtube.com/vi/j_JMjlVs43U/0.jpg)](https://www.youtube.com/watch?v=j_JMjlVs43U)
+
 The user's navigation bar is different from that of the server administrators.
 
 The client will only have a button on the navigation bar to open the store UI to be able to buy, as long as the store is open.
