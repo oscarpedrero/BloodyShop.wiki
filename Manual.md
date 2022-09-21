@@ -23,6 +23,8 @@ This mod idea was a suggestion from [@Daavy](https://ideas.vrisingmods.com/posts
 
 If we want to have the UI in the game we must install the mod also in the client. You can see how to install it thanks to the video that our colleague @godwin has created in which he explains how to do it.
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/j_JMjlVs43U" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
 [![INSTALL MOD IN CLIENT](https://img.youtube.com/vi/j_JMjlVs43U/0.jpg)](https://www.youtube.com/watch?v=j_JMjlVs43U)
 
 
