@@ -1,5 +1,3 @@
-## Gloomrot Update
-
 # Credits
 
 This mod idea was a suggestion from [@Daavy](https://ideas.vrisingmods.com/posts/11/silver-shop) on our community idea tracker, please go vote and suggest your ideas: https://ideas.vrisingmods.com/
