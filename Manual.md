@@ -51,6 +51,11 @@ enabled = true
 # Default value: Bloody Shop
 name = Bloody Shop
 
+## Coin name.
+# Setting type: String
+# Default value: Silver Coin
+coinName = Silver Coin
+
 ## Item that will be used as currency within the service, by default they are silver coins, if you want to change the item you must include the GUID of said object that you can get from https://gaming.tools/v-rising/items
 # Setting type: Int32
 # Default value: -949672483
@@ -181,7 +186,7 @@ There are currently four commands for admins:
 |--------------------------------------------------|-------------------------------|
 | `.shop open`                                   | Command to open the store         
 | `.shop close`                 | Command to open the store.
-| `.shop add <PrefabGUID> <Price> <Stock>`   | Command to add an item to the store. To get the PrefabGUID you must visit the web [https://gaming.tools/v-rising/items](https://gaming.tools/v-rising/items) and get the PrefabGUID Value as shown in the image below
+| `.shop add "<NameOfProduct" <PrefabGUID> <Price> <Stock>`   | Command to add an item to the store. To get the PrefabGUID you must visit the web [https://gaming.tools/v-rising/items](https://gaming.tools/v-rising/items) and get the PrefabGUID Value as shown in the image below Example: .shop add "Silver Coin" -949672483 1 100
 | `.shop remove <NumberItem>` | Command to remove an item from the store.
 
 ![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Images/prefabGUID.JPG?raw=true)
