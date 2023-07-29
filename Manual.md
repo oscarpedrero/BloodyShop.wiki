@@ -1,4 +1,4 @@
-## Gloomrot Update
+# Gloomrot Update
 
 Since the update to Gloomrot the server does not have the names of the Prefabs, so the name of the Prefab has been added to the add command as a necessary parameter.
 
