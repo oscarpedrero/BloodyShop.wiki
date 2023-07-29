@@ -16,7 +16,7 @@ This mod idea was a suggestion from [@Daavy](https://ideas.vrisingmods.com/posts
 # Requirements
 
 - [BepInExPack V Rising](https://v-rising.thunderstore.io/package/BepInEx/BepInExPack_V_Rising/) (Client and Server)
-- [Wetstone](https://v-rising.thunderstore.io/package/molenzwiebel/Wetstone/) (Client and Server)
+- [BloodStone >= 0.1.5 ](https://v-rising.thunderstore.io/package/deca/Bloodstone/) (Client and Server)
 - [VampireCommandFramework](https://github.com/decaprime/VampireCommandFramework) (Only on the server)
 
 If we want to have the UI in the game we must install the mod also in the client. You can see how to install it thanks to the video that our colleague @godwin has created in which he explains how to do it.
