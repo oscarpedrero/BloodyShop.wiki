@@ -156,6 +156,7 @@ MaxCoinsPerDayPerPlayerPvp = 20
 |----------------|-------------------------------|-----------------------------------------------------------------|-----------------------------|
 |ConfigShop|`enabled `            | Define if the store is open or closed | true
 |ConfigShop|`name`| Store's name. This name will also serve as a prefix for the command, that is, if you put Black Market, for example, the system will parse the name, remove space and pass it to lowercase, so the command will be !blackmarket                 |Bloody Shop
+|ConfigShop|`coinName `            | CoinName              | Silver Coin
 |ConfigShop|`coinGUID `            | Item that will be used as currency within the service, by default they are silver coins, if you want to change the item you must include the GUID of said object that you can get from https://gaming.tools/v-rising/items              | [-949672483](https://gaming.tools/v-rising/items/item_ingredient_silvercoin)
 |ConfigShop|`announceAddRemovePublic`            | Public announcement when an item is added or removed from the store | true
 |ConfigShop|`announceBuyPublic`            | Public announcement when someone buys an item from the store | true
