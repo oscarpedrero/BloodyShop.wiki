@@ -171,8 +171,6 @@ MaxCoinsPerDayPerPlayerPvp = 20
 |----------------|-------------------------------|-----------------------------------------------------------------|-----------------------------|
 |ConfigShop|`enabled `            | Define if the store is open or closed | true
 |ConfigShop|`name`| Store's name. This name will also serve as a prefix for the command, that is, if you put Black Market, for example, the system will parse the name, remove space and pass it to lowercase, so the command will be !blackmarket                 |Bloody Shop
-|ConfigShop|`coinName `            | CoinName              | Silver Coin
-|ConfigShop|`coinGUID `            | Item that will be used as currency within the service, by default they are silver coins, if you want to change the item you must include the GUID of said object that you can get from https://discord.com/channels/978094827830915092/1117273637024714862/1117273642817044571             | [-949672483](https://gaming.tools/v-rising/items/item_ingredient_silvercoin)
 |ConfigShop|`announceAddRemovePublic`            | Public announcement when an item is added or removed from the store | true
 |ConfigShop|`announceBuyPublic`            | Public announcement when someone buys an item from the store | true
 |DropSystem|`enabled`            | Enable Drop System  | true
@@ -202,6 +200,9 @@ There are currently four commands for admins:
 | `.shop close`                 | Command to open the store.
 | `.shop add "<NameOfProduct" <PrefabGUID> <Price> <Stock> <Stack>`   | Command to add an item to the store. To get the PrefabGUID you must visit [Complete list of prefabs](https://discord.com/channels/978094827830915092/1117273637024714862/1117273642817044571) and get the PrefabGUID Value as shown in the image below Example: .shop add "Silver Coin" -949672483 1 100
 | `.shop remove <NumberItem>` | Command to remove an item from the store.
+| `.shop currency add "<NameOfCurrency" <PrefabGUID>`   | Command to add an currency to the store. To get the PrefabGUID you must visit [Complete list of prefabs](https://discord.com/channels/978094827830915092/1117273637024714862/1117273642817044571) and get the PrefabGUID Value as shown in the image below Example: .shop currency add "Silver Coin" -949672483
+| `.shop currency list` | Command to get list of currencies from the store.
+| `.shop currency remove <NumberItem>` | Command to remove an currency from the store.
 
 ![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Images/prefabGUID.JPG?raw=true)
 
