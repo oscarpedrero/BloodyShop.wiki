@@ -1,3 +1,4 @@
+
 # Gloomrot Update
 
 Since the update to Gloomrot the server does not have the names of the Prefabs, so the name of the Prefab has been added to the add command as a necessary parameter.
@@ -50,6 +51,7 @@ Once the mod is installed, it's time for configuration:
 For this we will go to the folder that we have defined within BepInEx for the configuration files and there we will find the configuration file of the mod called `BloodyShop.cfg` that we will explain:
 
 ```
+## Settings file was created by plugin BloodyShop v0.9.8
 ## Plugin GUID: BloodyShop
 
 [ConfigShop]
@@ -59,20 +61,10 @@ For this we will go to the folder that we have defined within BepInEx for the co
 # Default value: true
 enabled = true
 
-## Store's name. This name will also serve as a prefix for the command, that is, if you put Black Market, for example, the system will parse the name, remove space and pass it to lowercase, so the command will be !blackmarket
+## Store's name
 # Setting type: String
 # Default value: Bloody Shop
 name = Bloody Shop
-
-## Coin name.
-# Setting type: String
-# Default value: Silver Coin
-coinName = Silver Coin
-
-## Item that will be used as currency within the service, by default they are silver coins, if you want to change the item you must include the GUID of said object that you can get from https://discord.com/channels/978094827830915092/1117273637024714862/1117273642817044571
-# Setting type: Int32
-# Default value: -949672483
-coinGUID = -949672483
 
 ## Public announcement when an item is added or removed from the store
 # Setting type: Boolean
@@ -104,17 +96,17 @@ IncrementPercentageDropEveryTenLevelsNpc = 5
 ## Minimum currency an NPC can drop
 # Setting type: Int32
 # Default value: 1
-DropdNpcCoinsMin = 1
+DropdNpcCurrenciesMin = 1
 
 ## Maximum currency an NPC can drop
 # Setting type: Int32
 # Default value: 5
-DropNpcCoinsMax = 5
+DropNpcCurrenciesMax = 5
 
 ## Maximum number of currency that a user can get per day by NPC death
 # Setting type: Int32
 # Default value: 5
-MaxCoinsPerDayPerPlayerNpc = 5
+MaxCurrenciesPerDayPerPlayerNpc = 5
 
 ## Percent chance that an VBlood will drop the type of currency from the shop
 # Setting type: Int32
@@ -129,17 +121,17 @@ IncrementPercentageDropEveryTenLevelsVBlood = 5
 ## Minimum currency an VBlood can drop
 # Setting type: Int32
 # Default value: 10
-DropVBloodCoinsMin = 10
+DropVBloodCurrenciesMin = 10
 
 ## Maximum currency an VBlood can drop
 # Setting type: Int32
 # Default value: 20
-DropVBloodCoinsMax = 20
+DropVBloodCurrenciesMax = 20
 
 ## Maximum number of currency that a user can get per day by VBlood death
 # Setting type: Int32
 # Default value: 20
-MaxCoinsPerDayPerPlayerVBlood = 20
+MaxCurrenciesPerDayPerPlayerVBlood = 20
 
 ## Percent chance that victory in a PVP duel will drop the type of currency in the store
 # Setting type: Int32
@@ -154,17 +146,17 @@ IncrementPercentageDropEveryTenLevelsPvp = 5
 ## Minimum currency can drop victory in PVP
 # Setting type: Int32
 # Default value: 15
-DropPvpCoinsMin = 15
+DropPvpCurrenciesMin = 15
 
 ## Maximum currency can drop victory in PVP
 # Setting type: Int32
 # Default value: 20
-DropPvpCoinsMax = 20
+DropPvpCurrenciesMax = 20
 
 ## Maximum number of currency that a user can get per day by victory in PVP
 # Setting type: Int32
 # Default value: 20
-MaxCoinsPerDayPerPlayerPvp = 20
+MaxCurrenciesPerDayPerPlayerPvp = 20
 ```
 
 |SECTION|PARAM| DESCRIPTION                                                     | DEFAULT
@@ -231,24 +223,51 @@ When you enter the game, press the key that you have configured to show the UI (
 
 | BUTTON                                          |DESCRIPTION
 |--------------------------------------------------|-------------------------------|
-| `Shop Opened / Closed`                                   | Button to open the store UI to buy an item
-| `Add Item`                 | Button to open the admin UI to add items to the store
-| `Delete Item`                 | Button to open the admin UI to remove items from the store
-| `Open\Close Store`                 | Button to open or close the store within the game, this will imply that users will be able to buy or not items in the store
+| ![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Client/Buttons/shop-open.png?raw=true)                                   ![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Client/Buttons/shop-close.png?raw=true)| Button to open the store UI to buy an item
+| ![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Client/Buttons/config.png?raw=true)                 | Store configuration button from where you can add / remove products and add and remove currencies
+| ![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Client/Buttons/open.png?raw=true)               ![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Client/Buttons/close.png?raw=true)| Button to open or close the store within the game, this will imply that users will be able to buy or not items in the store
 
-![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Images/navbar.JPG?raw=true)
+![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Images/navbar.png?raw=true)
 
-### Add Item
+### Administration tools
 
 The first thing we are going to see is the administration tools.
 
-We will click on the Add Item button to open the UI and add an object
+We will click on the Config Item button to open the UI and configure the shop
+
+### Add Currency
+
+![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Images/adminaddcurrenciesui.png?raw=true)
+
+The first thing we have to do is configure one or more currencies through which players can buy in the store.
+
+The first thing we see is a bar where we can write the name of the item that we want to include in the store as currency. Once we start typing the store, it will search for the products that contain the text we are typing in the search bar.
+
+Once we have the currency that we want to add to the store, we only have to click on the Add Currency button.
+
+### Delete Currency
+
+![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Images/admindelcurrenciesuisearch.png?raw=true)
+
+We will now move on to the UI for deleting currency.
+
+To do this, we will click on the "Delete Item" button on the navigation bar and the UI will open to delete currencys.
+
+In this UI we can search for a store item or browse through the store pages until we find the desired item.
+
+Once we have the object that we want to delete, it is as simple as clicking on the "Delete" button to delete said object from the store.
+
+> If the currency is associated with one or more items, it will not let you delete it.
+
+### Add Item
 
 ![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Images/adminaddui.png?raw=true)
 
+We will click on the Add Item button to open the UI and add an object
+
 The first thing we see is a bar where we can write the name of the item that we want to include in the store.  Once we start writing the store, it will go looking for the products that contain the text that we are writing in the search bar.
  
-Once we have the product that we want to add to the store, we only have to fill in the price of the object and the stock that we want it to have in the store and click on the Add Item button.
+Once we have the product that we want to add to the store, we only have to fill in the currency you want to set to buy this item, the price of the object, the stock and the stack that we want it to have in the store and click on the Add item button.
 
 > if we want it to be infinite we will have to enter a value of -1
 
@@ -256,11 +275,11 @@ Once we have the product that we want to add to the store, we only have to fill 
 
 ### Delete Item
 
+![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Images/admindeluisearch.png?raw=true)
+
 We will now move on to the UI for deleting objects.
 
 To do this, we will click on the "Delete Item" button on the navigation bar and the UI will open to delete objects.
-
-![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Images/admindeluisearch.png?raw=true)
 
 In this UI we can search for a store item or browse through the store pages until we find the desired item.
 
@@ -275,7 +294,7 @@ This option is used so that when the administrators want to close the store for 
 Likewise, the button on the Navigation bar will also be deactivated to open the store UI.
 
 Shop Open NavBar
-![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Images/navbar.JPG?raw=true)
+![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Images/navbar.png?raw=true)
 
 Shop Closed NavBar
 ![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Images/navarclosestore.png?raw=true)
@@ -298,6 +317,8 @@ Shop Closed NavBar
 
 If we want to have the UI in the game we must install the mod also in the client. You can see how to install it thanks to the video that our colleague @godwin has created in which he explains how to do it.
 
+Don't forget to copy the two DLL files that are included in the zip. BloodyShop.dll and UniverseLib.IL2CPP.Interop.dll since without the latter we will not be able to visualize the UI
+
 [![INSTALL MOD IN CLIENT](https://img.youtube.com/vi/j_JMjlVs43U/0.jpg)](https://www.youtube.com/watch?v=j_JMjlVs43U)
 
 The user's navigation bar is different from that of the server administrators.
@@ -315,7 +336,7 @@ We have several ways to find products:
 - Through the search engine that we have in the header of the UI
 - Through pagination and the view of the UI itself.
 
-In each line of the objects we can see the stock, the name of the object with its corresponding icon, the price of each object and the "BUY" button
+In each line of the objects we can see the stock, the name of the object with its corresponding icon and the stack number that includes that item, the price of each object and the "BUY" button
 
 > In case an object has infinite stock it will appear instead of a number "-"
 
