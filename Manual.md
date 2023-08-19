@@ -29,6 +29,13 @@ This mod idea was a suggestion from [@Daavy](https://ideas.vrisingmods.com/posts
 
 [@Paps](https://github.com/phillipsOG) for all the help and encouragement he has given us to get this idea off the ground.
 
+**A special thanks to the testers and supporters of the project:**
+
+- @Vex [Vexor Gaming](https://discord.gg/rxaTBzjuMc) as a tester and great supporter, who provided his server as a test platform!
+- @SynovA [Iron Fist RPG](https://discord.gg/iron-fist-rpg) as a tester and great supporter, who provided his server as a test platform!
+- @iska as a tester and great supporter!
+- @JosiUwU as a supporter for manuals.
+
 # Requirements
 
 - [BepInExPack V Rising >= 1.668.5](https://v-rising.thunderstore.io/package/BepInEx/BepInExPack_V_Rising/) (Client and Server)
