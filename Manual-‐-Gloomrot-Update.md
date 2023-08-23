@@ -4,10 +4,10 @@
 Since the update to Gloomrot the server does not have the names of the Prefabs, so the name of the Prefab has been added to the add command as a necessary parameter.
 
 New command:
-.shop add "\<NameOfProduct\>" \<PrefabGUID\> \<Price\> \<Stock\> \<Stack\>
+.shop add "\<NameOfProduct\>" \<PrefabGUID\> \<Currency\> \<Price\> \<Stock\> \<Stack\>
 
 Example:
-.shop add "Silver Coin" -949672483 1 100 1
+.shop add "Silver Coin" -949672483 1 1 100 1
 
 This name is only visible through the chat commands, if the client uses the mod he will see it in the language that the game has configured
 
