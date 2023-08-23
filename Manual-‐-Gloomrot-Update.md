@@ -197,7 +197,7 @@ There are currently four commands for admins:
 |--------------------------------------------------|-------------------------------|
 | `.shop open`                                   | Command to open the store         
 | `.shop close`                 | Command to open the store.
-| `.shop add "<NameOfProduct" <PrefabGUID> <Price> <Stock> <Stack>`   | Command to add an item to the store. To get the PrefabGUID you must visit [Complete list of prefabs](https://discord.com/channels/978094827830915092/1117273637024714862/1117273642817044571) and get the PrefabGUID Value as shown in the image below Example: .shop add "Silver Coin" -949672483 1 100
+| `.shop add "<NameOfProduct" <PrefabGUID> <Currency> <Price> <Stock> <Stack>`   | Command to add an item to the store. To get the PrefabGUID you must visit [Complete list of prefabs](https://discord.com/channels/978094827830915092/1117273637024714862/1117273642817044571) and get the PrefabGUID Value as shown in the image below Example: .shop add "Silver Coin" -949672483 1 1 100 1
 | `.shop remove <NumberItem>` | Command to remove an item from the store.
 | `.shop currency add "<NameOfCurrency" <PrefabGUID>`   | Command to add an currency to the store. To get the PrefabGUID you must visit [Complete list of prefabs](https://discord.com/channels/978094827830915092/1117273637024714862/1117273642817044571) and get the PrefabGUID Value as shown in the image below Example: .shop currency add "Silver Coin" -949672483
 | `.shop currency list` | Command to get list of currencies from the store.
