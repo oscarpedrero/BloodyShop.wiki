@@ -199,9 +199,10 @@ There are currently four commands for admins:
 | `.shop close`                 | Command to open the store.
 | `.shop add "<NameOfProduct" <PrefabGUID> <Currency> <Price> <Stock> <Stack>`   | Command to add an item to the store. To get the PrefabGUID you must visit [Complete list of prefabs](https://discord.com/channels/978094827830915092/1117273637024714862/1117273642817044571) and get the PrefabGUID Value as shown in the image below Example: .shop add "Silver Coin" -949672483 1 1 100 1
 | `.shop remove <NumberItem>` | Command to remove an item from the store.
-| `.shop currency add "<NameOfCurrency" <PrefabGUID>`   | Command to add an currency to the store. To get the PrefabGUID you must visit [Complete list of prefabs](https://discord.com/channels/978094827830915092/1117273637024714862/1117273642817044571) and get the PrefabGUID Value as shown in the image below Example: .shop currency add "Silver Coin" -949672483
+| `.shop currency add "<NameOfCurrency" <PrefabGUID> <Drop(true/false)>`   | Command to add an currency to the store. To get the PrefabGUID you must visit [Complete list of prefabs](https://discord.com/channels/978094827830915092/1117273637024714862/1117273642817044571) and get the PrefabGUID Value as shown in the image below. The last parameter is used to indicate to the drop system if you want to activate this currency so that it drops when killing an NPC Example: .shop currency add "Silver Coin" -949672483 true 
 | `.shop currency list` | Command to get list of currencies from the store.
 | `.shop currency remove <NumberItem>` | Command to remove an currency from the store.
+| `.shop reload` | Reload products and currencies files from server.
 
 ![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Images/prefabGUID.JPG?raw=true)
 
@@ -250,7 +251,7 @@ The first thing we have to do is configure one or more currencies through which 
 
 The first thing we see is a bar where we can write the name of the item that we want to include in the store as currency. Once we start typing the store, it will search for the products that contain the text we are typing in the search bar.
 
-Once we have the currency that we want to add to the store, we only have to click on the Add Currency button.
+Once we have the currency that we want to add to the store, you just have to select if you want to activate it for the release system ( True ) or not ( False ) and press the add currency button.
 
 ### Delete Currency
 
