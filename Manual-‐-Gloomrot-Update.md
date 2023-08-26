@@ -308,6 +308,25 @@ Shop Closed NavBar
 
 # Mod Client
 
+## Configuration
+We will start with the configuration part.
+
+Once the mod is installed, it's time for configuration:
+
+For this we will go to the folder that we have defined within BepInEx for the configuration files and there we will find the configuration file of the mod called `BloodyShop.cfg` that we will explain:
+
+```
+## Settings file was created by plugin BloodyShop v0.9.8
+## Plugin GUID: BloodyShop
+
+[Client]
+
+## Enable Sounds
+# Setting type: Boolean
+# Default value: true
+enabled = true
+```
+
 ## Client Commands
 | COMMAND                                          |DESCRIPTION
 |--------------------------------------------------|-------------------------------|
