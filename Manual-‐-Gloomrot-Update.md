@@ -214,7 +214,7 @@ There are currently four commands for admins:
 
 To have the UI in the game and be able to manage the store as admin you must install the mod in your client.
 
-To do this, copy the .BloodyShop.dll and Wetstone.dll into the BepInEx plugins folder.
+To do this, copy the .BloodyShop.dll, UniverseLib.IL2CPP.Interop.dll and BloodStone.dll into the BepInEx plugins folder.
 
 ### Configuration
 
