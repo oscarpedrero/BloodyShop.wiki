@@ -15,6 +15,8 @@ Example Item:
 Example Buff:
 .shop add Cursed 1425734039 1 1 1 1 true
 
+[Buff List by Vex](https://github.com/oscarpedrero/BloodyShop/wiki/Manual-%E2%80%90-Gloomrot-Update#buff-list-recomendation-by-vex-vexor-gaming)
+
 This name is only visible through the chat commands, if the client uses the mod he will see it in the language that the game has configured
 
 For this same reason, it is best to manage the store from the client, which implies that you must [install the BloodyShop mod on the client](https://github.com/oscarpedrero/BloodyShop/wiki/Manual#requirements) and the server if you are a server administrator.
