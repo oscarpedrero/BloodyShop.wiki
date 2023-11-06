@@ -445,7 +445,7 @@ This is what happened in the different cases of the drop system on the death of 
 
 This same configuration can be customized for the three drop events that we mentioned above.
 
-## Buff recomendation by @Vex [Vexor Gaming](https://discord.gg/rxaTBzjuMc)
+# Buff list recomendation by @Vex [Vexor Gaming](https://discord.gg/rxaTBzjuMc)
 ```
 Cursed: 1425734039
 Howl: -91451769
