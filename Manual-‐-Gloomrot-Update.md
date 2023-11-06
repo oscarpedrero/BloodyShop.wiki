@@ -4,10 +4,13 @@
 Since the update to Gloomrot the server does not have the names of the Prefabs, so the name of the Prefab has been added to the add command as a necessary parameter.
 
 New command:
-.shop add "\<NameOfProduct\>" \<PrefabGUID\> \<Currency\> \<Price\> \<Stock\> \<Stack\>
+.shop add "\<NameOfProduct\>" \<PrefabGUID\> \<Currency\> \<Price\> \<Stock\> \<Stack\> \<Buff|true/false\> 
 
-Example:
-.shop add "Silver Coin" -949672483 1 1 100 1
+Example Item:
+.shop add "Silver Currency" -949672483 1 1 1 100 1 false
+
+Example Buff:
+.shop add Cursed 1425734039 1 1 1 1 true
 
 This name is only visible through the chat commands, if the client uses the mod he will see it in the language that the game has configured
 
@@ -29,6 +32,8 @@ This mod idea was a suggestion from [@Daavy](https://ideas.vrisingmods.com/posts
 
 [@Paps](https://github.com/phillipsOG) for all the help and encouragement he has given us to get this idea off the ground.
 
+[@NopeyBoi](https://github.com/NopeyBoi) Author of the buff system that I extracted from [ChatCommands](https://github.com/NopeyBoi/ChatCommands) mod
+
 **A special thanks to the testers and supporters of the project:**
 
 - @Vex [Vexor Gaming](https://discord.gg/rxaTBzjuMc) as a tester and great supporter, who provided his server as a test platform!
@@ -40,7 +45,9 @@ This mod idea was a suggestion from [@Daavy](https://ideas.vrisingmods.com/posts
 
 - [BepInExPack V Rising >= 1.668.5](https://v-rising.thunderstore.io/package/BepInEx/BepInExPack_V_Rising/) (Client and Server)
 - [BloodStone >= 0.1.5 ](https://v-rising.thunderstore.io/package/deca/Bloodstone/) (Client and Server)
+- UniverseLib.IL2CPP.Interop.dll include in zip (Only on the client)
 - [VampireCommandFramework >= 0.8.0 ](https://github.com/decaprime/VampireCommandFramework) (Only on the server)
+
 
 If we want to have the UI in the game we must install the mod also in the client. You can see how to install it thanks to the video that our colleague @godwin has created in which he explains how to do it.
 
