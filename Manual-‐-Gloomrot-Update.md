@@ -3,7 +3,10 @@
 
 Since the update to Gloomrot the server does not have the names of the Prefabs, so the name of the Prefab has been added to the add command as a necessary parameter.
 
-New command:
+Add currency:
+.shop currency add "Silver Coin" -949672483 true
+
+New add command:
 .shop add "\<NameOfProduct\>" \<PrefabGUID\> \<Currency\> \<Price\> \<Stock\> \<Stack\> \<Buff|true/false\> 
 
 Example Item:
