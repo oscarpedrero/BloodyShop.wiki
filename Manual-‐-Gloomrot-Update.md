@@ -1,7 +1,7 @@
 
 # Gloomrot Update
 
-Since the update to Gloomrot the server does not have the names of the Prefabs, so the name of the Prefab has been added to the add command as a necessary parameter.
+Since the update to Gloomrot, the server does not have the names of the Prefabs, so the name of the Prefab has been added to the add command as a necessary parameter.
 
 Add currency:
 .shop currency add "Silver Coin" -949672483 true
@@ -212,9 +212,9 @@ There are currently four commands for admins:
 | `.shop add "<NameOfProduct" <PrefabGUID> <Currency> <Price> <Stock> <Stack> <Buff(true/false)>`   | Command to add an item or buff to the store. To get the PrefabGUID you must visit [Complete list of prefabs](https://discord.com/channels/978094827830915092/1117273637024714862/1117273642817044571) and get the PrefabGUID Value as shown in the image below Example Item: .shop add "Silver Coin" -949672483 1 1 100 1 false Example Buff: .shop add Cursed 1425734039 1 1 1 1 true [Buff List by Vex](https://github.com/oscarpedrero/BloodyShop/wiki/Manual-%E2%80%90-Gloomrot-Update#buff-list-recomendation-by-vex-vexor-gaming)
 | `.shop remove <NumberItem>` | Command to remove an item from the store.
 | `.shop currency add "<NameOfCurrency" <PrefabGUID> <Drop(true/false)>`   | Command to add an currency to the store. To get the PrefabGUID you must visit [Complete list of prefabs](https://discord.com/channels/978094827830915092/1117273637024714862/1117273642817044571) and get the PrefabGUID Value as shown in the image below. The last parameter is used to indicate to the drop system if you want to activate this currency so that it drops when killing an NPC Example: .shop currency add "Silver Coin" -949672483 true 
-| `.shop currency list` | Command to get list of currencies from the store.
+| `.shop currency list` | Command to get the list of currencies from the store.
 | `.shop currency remove <NumberItem>` | Command to remove an currency from the store.
-| `.shop reload` | Reload products and currencies files from server.
+| `.shop reload` | Reload products and currencies files from the server.
 
 ![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Images/prefabGUID.JPG?raw=true)
 
@@ -226,13 +226,13 @@ There are currently four commands for admins:
 
 To have the UI in the game and be able to manage the store as admin you must install the mod in your client.
 
-To do this, copy the .BloodyShop.dll, UniverseLib.IL2CPP.Interop.dll and BloodStone.dll into the BepInEx plugins folder.
+To do this, copy the .BloodyShop.dll, UniverseLib.IL2CPP.Interop.dll, and BloodStone.dll into the BepInEx plugins folder.
 
 ### Configuration
 
 The only configuration that exists for the mod is the key to open or close the UI.
 
-For this we will go to Configuration -> Controls and at the end of the list you will see the option BLOODYSHOP -> Toggle Shop UI where you must configure the key you want for this action.
+For this, we will go to Configuration -> Controls and at the end of the list you will see the option BLOODYSHOP -> Toggle Shop UI where you must configure the key you want for this action.
 
 ![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Images/configKey.png?raw=true)
 
@@ -244,7 +244,7 @@ When you enter the game, press the key that you have configured to show the UI (
 | BUTTON                                          |DESCRIPTION
 |--------------------------------------------------|-------------------------------|
 | ![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Client/Buttons/shop-open.png?raw=true)                                   ![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Client/Buttons/shop-close.png?raw=true)| Button to open the store UI to buy an item
-| ![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Client/Buttons/config.png?raw=true)                 | Store configuration button from where you can add / remove products and add and remove currencies
+| ![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Client/Buttons/config.png?raw=true)                 | Store configuration button from where you can add/remove products and add and remove currencies
 | ![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Client/Buttons/open.png?raw=true)               ![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Client/Buttons/close.png?raw=true)| Button to open or close the store within the game, this will imply that users will be able to buy or not items in the store
 
 ![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Images/navbar.png?raw=true)
@@ -287,9 +287,9 @@ We will click on the Add Item button to open the UI and add an object
 
 The first thing we see is a bar where we can write the name of the item that we want to include in the store.  Once we start writing the store, it will go looking for the products that contain the text that we are writing in the search bar.
  
-Once we have the product that we want to add to the store, we only have to fill in the currency you want to set to buy this item, the price of the object, the stock and the stack that we want it to have in the store and click on the Add item button.
+Once we have the product that we want to add to the store, we only have to fill in the currency you want to set to buy this item, the price of the object, the stock, and the stack that we want it to have in the store and click on the Add item button.
 
-> if we want it to be infinite we will have to enter a value of -1
+> If we want it to be infinite we will have to enter a value of -1
 
 ![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Images/adminadduisearch.png?raw=true)
 
@@ -309,7 +309,7 @@ Once we have the object that we want to delete, it is as simple as clicking on t
 
 The next thing we will do is try to open or close the store.
 
-This option is used so that when the administrators want to close the store for any reason (or open it), they click on the "Close Store" button on the navigation bar and the store and the windows of the store users will immediately be closed.
+This option is used so that when the administrators want to close the store for any reason (or open it), they click on the "Close Store" button on the navigation bar, and the store and the windows of the store users will immediately be closed.
 
 Likewise, the button on the Navigation bar will also be deactivated to open the store UI.
 
@@ -326,7 +326,7 @@ We will start with the configuration part.
 
 Once the mod is installed, it's time for configuration:
 
-For this we will go to the folder that we have defined within BepInEx for the configuration files and there we will find the configuration file of the mod called `BloodyShop.cfg` that we will explain:
+For this, we will go to the folder that we have defined within BepInEx for the configuration files and there we will find the configuration file of the mod called `BloodyShop.cfg` that we will explain:
 
 ```
 ## Settings file was created by plugin BloodyShop v0.9.8
@@ -375,7 +375,7 @@ We have several ways to find products:
 - Through the search engine that we have in the header of the UI
 - Through pagination and the view of the UI itself.
 
-In each line of the objects we can see the stock, the name of the object with its corresponding icon and the stack number that includes that item, the price of each object and the "BUY" button
+In each line of the objects we can see the stock, the name of the object with its corresponding icon and the stack number that includes that item, the price of each object, and the "BUY" button
 
 > In case an object has infinite stock it will appear instead of a number "-"
 
@@ -391,21 +391,21 @@ This system can be activated or not depending on whether the material we want to
 
 The system works in such a way that we will define a percentage of opportunity for the store's currency to drop each time the following events occur:
 
-- Death of an npc by a player
+- Death of an NPC by a player
 - Death of a VBlood by a player
 - Every time someone wins a PVP duel
 
-For this we have included several parameters that are configured through the mod configuration file on the server. For each of those three events there are several values ​​that we can configure:
+For this, we have included several parameters that are configured through the mod configuration file on the server. For each of those three events there are several values ​​that we can configure:
 
 - Percentage of chance of falling when the event jumps
-- Percentage of drop chance increase every 10 levels.
+- Percentage of drop chance increases every 10 levels.
 - Minimum number of store coins that can drop in each event
 - Maximum number of store coins that can drop in each event
 - Maximum number of coins a player can get through this drop system.
 
-Let's take an example for an NPC drop system:
+Let's take an example of an NPC drop system:
 
-- We want to have a 10% probability that an npc, when killed, drops a number of coins from the store of a minimum of 1 and a maximum of 5
+- We want to have a 10% probability that an NPC, when killed, drops a number of coins from the store of a minimum of 1 and a maximum of 5
 - And that the increase every 10 levels of that NPC is 2%
 - With a maximum of 40 coins per day for each player.
 
@@ -447,7 +447,24 @@ This is what happened in the different cases of the drop system on the death of 
 
 This same configuration can be customized for the three drop events that we mentioned above.
 
-# Buff list recomendation by @Vex [Vexor Gaming](https://discord.gg/rxaTBzjuMc)
+# (**NEW**) Selling Visual Buffs:
+
+You will be able to add custom in-game visual buffs that won't affect the character stats at all _(at least most of them)_, with this system you can add a visual buff using the following command for example: `.shop add Cursed 1425734039 1 1 1 1 true`
+
+`.shop add "<NameOfProduct>" <PrefabGUID> <Currency> <Price> <Stock> <Stack> <Buff(true/false)>`
+
+* `.shop add`: initial command
+* `<NameOfProduct>`: Cursed
+* `<PrefabGUID>`: 1425734039
+* `<Currency>`: 1
+* `<Price>`: 1
+* `<Stock>`: 1
+* `<Stack>`: 1 
+* `<Buff(true/false)>`: true
+
+Keep in mind that for now visual buffs can only be added through in-game commands and won't be available to add via the UI, also players who will purchase the same buff twice **they will lose the initial one** to prevent stacking, so it's preferable to educate your players not to buy the same buff twice.
+
+# Buff list recommendation by @Vex [Vexor Gaming](https://discord.gg/JpVsKVvKNR)
 ```
 Cursed: 1425734039
 Howl: -91451769
@@ -465,7 +482,7 @@ Bane": 1688799287
 Agony": 1025643444
 Poison": -1965215729
 Ignite: 1533067119
-Golden: -1515928707
+Golden: -1515928707 (Gives 20% attack speed)
 Shadow Walk: -1124645803
 Emerald: -1559874083
 ```
