@@ -469,7 +469,6 @@ Keep in mind that for now visual buffs can only be added through in-game command
 Cursed: 1425734039
 Howl: -91451769
 Enrage: 1491093272
-Fire Rain: 338236052
 Strike: 1817037486
 Chaos: 1163490655
 Light: 178225731
@@ -478,11 +477,8 @@ Ink: 1239119769
 Quick Shot: 1520432556
 Sparkling: 529399706
 Burn: -1572696947
-Bane": 1688799287
 Agony": 1025643444
 Poison": -1965215729
-Ignite: 1533067119
-Golden: -1515928707 (Gives 20% attack speed)
 Shadow Walk: -1124645803
 Emerald: -1559874083
 ```
