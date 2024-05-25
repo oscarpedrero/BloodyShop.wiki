@@ -3,7 +3,8 @@
 
 # Important note
 
-At the moment it only works in the server version, the client mode with the UI is disabled
+- At the moment it only works in the server version, the client mode with the UI is disabled.
+- It needs version 1.2.2 or higher of [Bloody.Core](https://github.com/oscarpedrero/BloodyCore) to work, if you have other mods that use this library they will not be affected.
 
 # Credits
 
@@ -204,6 +205,42 @@ There are currently four commands for admins:
 > As seen in the image, the NumberItem is the first number that appears in the list in front of the product name and between brackets.
 
 ![alt text](https://github.com/oscarpedrero/BloodyShop/blob/master/Images/numberitem.png?raw=true)
+
+# Selling Visual Buffs:
+
+You will be able to add custom in-game visual buffs that won't affect the character stats at all _(at least most of them)_, with this system you can add a visual buff using the following command for example: `.shop add Cursed 1425734039 1 1 1 1 true`
+
+`.shop add "<NameOfProduct>" <PrefabGUID> <Currency> <Price> <Stock> <Stack> <Buff(true/false)>`
+
+* `.shop add`: initial command
+* `<NameOfProduct>`: Cursed
+* `<PrefabGUID>`: 1425734039
+* `<Currency>`: 1
+* `<Price>`: 1
+* `<Stock>`: 1
+* `<Stack>`: 1 
+* `<Buff(true/false)>`: true
+
+Keep in mind that for now visual buffs can only be added through in-game commands and won't be available to add via the UI, also players who will purchase the same buff twice **they will lose the initial one** to prevent stacking, so it's preferable to educate your players not to buy the same buff twice.
+
+# Buff list recommendation by @Vex [Vexor Gaming](https://discord.gg/JpVsKVvKNR)
+```
+Cursed: 1425734039
+Howl: -91451769
+Enrage: 1491093272
+Strike: 1817037486
+Chaos: 1163490655
+Light: 178225731
+Necrotic Pulse: 617294156
+Ink: 1239119769
+Quick Shot: 1520432556
+Sparkling: 529399706
+Burn: -1572696947
+Agony": 1025643444
+Poison": -1965215729
+Shadow Walk: -1124645803
+Emerald: -1559874083
+```
 
 ## Admin UI
 
@@ -429,39 +466,3 @@ This is what happened in the different cases of the drop system on the death of 
 - ...      And so we would continue up to the level that is indicated for each NPC until we reach the limit per player per day, which in that case would not have any chance of getting drops from the store.
 
 This same configuration can be customized for the three drop events that we mentioned above.
-
-# (**NEW**) Selling Visual Buffs:
-
-You will be able to add custom in-game visual buffs that won't affect the character stats at all _(at least most of them)_, with this system you can add a visual buff using the following command for example: `.shop add Cursed 1425734039 1 1 1 1 true`
-
-`.shop add "<NameOfProduct>" <PrefabGUID> <Currency> <Price> <Stock> <Stack> <Buff(true/false)>`
-
-* `.shop add`: initial command
-* `<NameOfProduct>`: Cursed
-* `<PrefabGUID>`: 1425734039
-* `<Currency>`: 1
-* `<Price>`: 1
-* `<Stock>`: 1
-* `<Stack>`: 1 
-* `<Buff(true/false)>`: true
-
-Keep in mind that for now visual buffs can only be added through in-game commands and won't be available to add via the UI, also players who will purchase the same buff twice **they will lose the initial one** to prevent stacking, so it's preferable to educate your players not to buy the same buff twice.
-
-# Buff list recommendation by @Vex [Vexor Gaming](https://discord.gg/JpVsKVvKNR)
-```
-Cursed: 1425734039
-Howl: -91451769
-Enrage: 1491093272
-Strike: 1817037486
-Chaos: 1163490655
-Light: 178225731
-Necrotic Pulse: 617294156
-Ink: 1239119769
-Quick Shot: 1520432556
-Sparkling: 529399706
-Burn: -1572696947
-Agony": 1025643444
-Poison": -1965215729
-Shadow Walk: -1124645803
-Emerald: -1559874083
-```
