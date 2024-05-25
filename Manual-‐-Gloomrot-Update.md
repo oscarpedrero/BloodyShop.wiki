@@ -1,27 +1,9 @@
 
-# Gloomrot Update
+# Update to VRising 1.0
 
-Since the update to Gloomrot, the server does not have the names of the Prefabs, so the name of the Prefab has been added to the add command as a necessary parameter.
+# Important note
 
-Add currency:
-.shop currency add "Silver Coin" -949672483 true
-
-New add command:
-.shop add "\<NameOfProduct\>" \<PrefabGUID\> \<Currency\> \<Price\> \<Stock\> \<Stack\> \<Buff(true/false)\> 
-
-Example Item:
-.shop add "Silver Currency" -949672483 1 1 1 100 1 false
-
-Example Buff:
-.shop add Cursed 1425734039 1 1 1 1 true
-
-[Buff List by Vex](https://github.com/oscarpedrero/BloodyShop/wiki/Manual-%E2%80%90-Gloomrot-Update#buff-list-recomendation-by-vex-vexor-gaming)
-
-This name is only visible through the chat commands, if the client uses the mod he will see it in the language that the game has configured
-
-For this same reason, it is best to manage the store from the client, which implies that you must [install the BloodyShop mod on the client](https://github.com/oscarpedrero/BloodyShop/wiki/Manual#requirements) and the server if you are a server administrator.
-
-[Complete list of prefabs](https://discord.com/channels/978094827830915092/1117273637024714862/1117273642817044571)
+At the moment it only works in the server version, the client mode with the UI is disabled
 
 # Credits
 
@@ -48,10 +30,11 @@ This mod idea was a suggestion from [@Daavy](https://ideas.vrisingmods.com/posts
 
 # Requirements
 
-- [BepInExPack V Rising >= 1.668.5](https://v-rising.thunderstore.io/package/BepInEx/BepInExPack_V_Rising/) (Client and Server)
-- [BloodStone >= 0.1.5 ](https://v-rising.thunderstore.io/package/deca/Bloodstone/) (Client and Server)
-- UniverseLib.IL2CPP.Interop.dll include in zip (Only on the client)
-- [VampireCommandFramework >= 0.8.0 ](https://github.com/decaprime/VampireCommandFramework) (Only on the server)
+1. [BepInEx](https://github.com/BepInEx/BepInEx) (Client and Server)
+2. [VampireCommandFramework](https://github.com/decaprime/VampireCommandFramework) (Client and Server)
+3. [Bloodstone](https://github.com/decaprime/Bloodstone) (Client and Server)
+3. [Bloody.Core](https://github.com/oscarpedrero/BloodyCore) (Client and Server)
+4. UniverseLib.IL2CPP.Interop.dll include in zip (Only on the client)
 
 
 If we want to have the UI in the game we must install the mod also in the client. You can see how to install it thanks to the video that our colleague @godwin has created in which he explains how to do it.
